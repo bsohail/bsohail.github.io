@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bilal Sohail, full-stack developer</title>
+<meta name="claude:search" content="A one-page developer portfolio for Bilal Sohail, a full-stack developer in Ottawa. A yellow first screen shows a patch panel whose coloured cables link each project to the tools it used; tap one to trace it. Below are project write-ups, work history, skills and contact links.">
+<meta name="description" content="Full-stack developer in Ottawa, available for contract work. React, TypeScript, D3, Go and AWS.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light;--jacket:#ffcf24;--ink:#17204d;--soft:#4c5478;--line:#d5d9ea;--blue:#1f4fd8;--magenta:#c2185b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0}ul,ol{padding:0;list-style:none}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,38px);line-height:1.1;font-weight:800;letter-spacing:-.015em}
+h3{font-size:22px;line-height:1.25;font-weight:700}
+a{color:inherit;text-underline-offset:.2em}a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.w{max-width:1160px;margin:auto;padding-inline:clamp(18px,4vw,40px)}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:8px 20px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none;border-radius:4px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{background:var(--jacket);padding-block:20px clamp(32px,5vw,64px)}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;margin-bottom:clamp(28px,5vw,56px)}
+nav b{margin-right:auto;font-size:19px}nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:500}
+.hero{display:grid;gap:36px}
+.intro p{margin:18px 0 26px;font-size:19px;max-width:34em}
+.act{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center}.act a:last-child{font-weight:700;min-height:44px;display:inline-flex;align-items:center}
+.panel{background:#fff;border-radius:6px;padding:20px clamp(12px,2.4vw,28px) 18px}
+.panel>p{min-height:3.1em;color:var(--soft);font-size:16px}
+.rack{position:relative;display:grid;grid-template-columns:minmax(0,43%) minmax(0,37%);justify-content:space-between;margin-top:10px}
+.rack ul{display:flex;flex-direction:column;justify-content:space-around}
+.rack button{font:inherit;font-size:15px;line-height:1.2;width:100%;min-height:44px;display:flex;align-items:center;gap:10px;background:none;border:0;padding:4px 0;color:inherit;cursor:pointer;text-align:left;transition:opacity .2s}
+.rack ul:first-of-type button{min-height:60px;font-weight:700;justify-content:flex-end;text-align:right}
+.rack i{flex:none;width:14px;height:14px;border:3px solid var(--c,var(--ink));border-radius:3px;background:#fff}
+.rack button[aria-pressed=true] i{background:var(--c,var(--ink))}
+.rack .off{opacity:.55}
+.rack svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.rack path{fill:none;stroke-width:3;stroke-linecap:round;transition:opacity .2s}
+.rack path.off{opacity:.1}
+@media(max-width:480px){nav b{width:100%}}
+@media(min-width:940px){.rack{grid-template-columns:minmax(0,40%) minmax(0,24%)}.hero{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center}}
+</style>
+<header class="top"><div class="w">
+  <nav aria-label="Main"><b>Bilal Sohail</b><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+  <div class="hero">
+    <div class="intro">
+      <h1>I build web interfaces and the services behind them</h1>
+      <p>I'm a full-stack developer in Ottawa, Canada, with about 3.5 years at Nokia. I take on contract work in React, TypeScript, D3 and Go.</p>
+      <div class="act"><a class="btn" href="mailto:bmsohail1@gmail.com">Email me</a><a href="#work">See my work</a></div>
+    </div>
+    <div class="panel">
+      <p id="say" aria-live="polite">What I built, plugged into what I built it with. Pick a project or a tool to trace it.</p>
+      <div class="rack" id="rack"><ul id="L" aria-label="Projects"></ul><ul id="R" aria-label="Tools"></ul><svg id="cables" aria-hidden="true"></svg></div>
+    </div>
+  </div>
+</div></header>
+<main>
+<style>
+section{padding-block:clamp(48px,7vw,88px)}
+.job{display:grid;gap:24px;padding-top:40px}.job+.job{margin-top:48px;border-top:2px solid var(--ink)}
+.job p{margin-top:12px;max-width:62ch}.job .links{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:10px}.links a{font-weight:700;min-height:44px;display:inline-flex;align-items:center}
+.job small,.note{font-size:15px;color:var(--soft)}
+.two{display:grid;gap:28px}.two>div{border-top:6px solid var(--c);padding-top:16px}
+.shot{display:block;width:100%;height:auto;border-radius:4px}
+.flow{background:#eaf0ff;border-radius:4px;padding:22px 22px 22px 26px}
+.flow li{position:relative;padding:0 0 20px 30px}.flow li:last-child{padding-bottom:0}
+.flow li::before{content:"";position:absolute;left:0;top:6px;width:14px;height:14px;border:3px solid var(--blue);border-radius:3px;background:#fff;z-index:1}
+.flow li:not(:last-child)::after{content:"";position:absolute;left:5.5px;top:18px;bottom:-8px;width:3px;background:var(--blue)}
+.flow b{display:block}.flow span{font-size:16px;color:var(--soft)}
+@media(min-width:800px){.two{grid-template-columns:1fr 1fr;gap:40px}.job.side{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:48px;align-items:center}}
+</style>
+<section id="work"><div class="w">
+  <h2>Work</h2>
+  <article class="job">
+    <div><h3>Full-stack work at Nokia</h3><p>My full-time work since May 2023. The code is private, so here is what I do in words.</p></div>
+    <div class="two">
+      <div style="--c:#1f4fd8"><h3>Interactive network map</h3><p>I build a D3.js view of network topology in React and TypeScript. I cut unnecessary re-renders, so large networks draw much faster.</p></div>
+      <div style="--c:#c2185b"><h3>Terminal in the browser</h3><p>I develop the Go services on Kubernetes behind an in-browser terminal. They stream live shell sessions to the page as they happen.</p></div>
+    </div>
+  </article>
+  <article class="job side">
+    <div><h3>Serverless chat app</h3>
+      <p>A personal project. People sign up, log in and send each other direct messages in real time. There is no server to look after: it runs on AWS Lambda, with the infrastructure written as code in AWS CDK.</p>
+      <p>Each message goes only to the person it's for, never to everyone connected.</p>
+      <div class="links"><a href="https://github.com/bsohail/serverless-chat-app">Code on GitHub</a></div></div>
+    <ol class="flow" aria-label="How a message travels">
+      <li><b>Sender's browser</b><span>Next.js, signed in with Cognito</span></li>
+      <li><b>API Gateway WebSocket</b><span>Checks the login token on connect</span></li>
+      <li><b>Lambda</b><span>Works out who sent it and who it's for</span></li>
+      <li><b>DynamoDB</b><span>Saves the message to the conversation</span></li>
+      <li><b>Recipient's browser</b><span>Shows it straight away if they're online</span></li>
+    </ol>
+  </article>
+  <article class="job side">
+    <div><h3>Quakewatch</h3>
+      <p>A live map of the past day's earthquakes, using U.S. Geological Survey data. A Go service checks for new quakes every minute and streams them to a React and D3 page.</p>
+      <p><small>Built with AI: Claude wrote most of the code. The demo is on free hosting, so the first load can take up to a minute.</small></p>
+      <div class="links"><a href="https://quakewatch-mfiz.onrender.com">Open the live demo</a><a href="https://github.com/bsohail/quakewatch">Code on GitHub</a></div></div>
+    <img class="shot" src="quakewatch.jpg" width="1320" height="900" alt="Quakewatch showing a world map with circles for recent earthquakes, a list of the latest ones and a bar chart of quakes per hour">
+  </article>
+</div></section>
+<style>
+#experience{background:#eaf0ff}
+.cols{display:grid;gap:40px}.cols h2{margin-bottom:24px}
+.jobs li+li{margin-top:24px}.jobs p{max-width:56ch}.jobs .when{color:var(--soft);font-size:16px}
+dt{font-weight:700}dd{color:var(--soft);margin-bottom:16px}
+@media(min-width:800px){.cols{grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:64px}}
+#contact{background:var(--ink);color:#fff}
+#contact p{margin:16px 0 24px;max-width:56ch;font-size:19px}
+#contact .btn{background:var(--jacket);color:var(--ink);overflow-wrap:anywhere}#contact :focus-visible{outline-color:var(--jacket)}
+#contact .links{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:14px}
+</style>
+<section id="experience"><div class="w cols">
+  <div><h2>Experience</h2><ul class="jobs">
+    <li><h3>Software Designer, Full Stack</h3><p class="when">Nokia, Ottawa. May 2023 to now</p><p>React and TypeScript features, a D3.js visualization, Go services on Kubernetes, and translation support across the front end.</p></li>
+    <li><h3>Software Developer, co-op</h3><p class="when">Nokia, Ottawa. September 2021 to May 2023</p><p>React features and Java Spring Boot APIs, delivered end to end.</p></li>
+    <li><h3>IT Intern</h3><p class="when">Ontario Power Generation, Darlington. January to April 2021</p><p>Network support, and a visual map of the campus network.</p></li>
+    <li><h3>Bachelor of Computer Science, Honours</h3><p class="when">University of Windsor, 2018 to 2023</p><p>Minor in Mathematics. President's Honour Roll and Dean's List.</p></li>
+  </ul></div>
+  <div><h2>Skills</h2><dl>
+    <dt>Front end</dt><dd>React, TypeScript, Next.js, Redux, Material UI, D3.js, responsive design</dd>
+    <dt>Back end and data</dt><dd>Go, Node.js, Express, Java, Spring Boot, REST APIs, MySQL, MongoDB, DynamoDB</dd>
+    <dt>Cloud</dt><dd>AWS (Lambda, API Gateway, Cognito, CDK), Docker, Kubernetes, Jenkins</dd>
+    <dt>AI tools</dt><dd>Cursor at work, Claude on personal projects</dd>
+  </dl></div>
+</div></section>
+<section id="contact"><div class="w">
+  <h2>Have a project in mind?</h2>
+  <p>I'm available for contract work about 20 hours a week, on Eastern Time. Tell me what you're building and where you need help.</p>
+  <a class="btn" href="mailto:bmsohail1@gmail.com">bmsohail1@gmail.com</a>
+  <div class="links"><a href="https://github.com/bsohail">GitHub</a><a href="https://www.linkedin.com/in/bsohail">LinkedIn</a></div>
+</div></section>
+</main>
+<script>
+{
+const P=[
+ ['Nokia web app','#1f4fd8',['React','TypeScript','D3.js','Redux','Material UI']],
+ ['Nokia browser terminal','#c2185b',['Go','Kubernetes']],
+ ['Nokia co-op','#6b4bc9',['React','Spring Boot']],
+ ['Serverless chat app','#0b8a99',['TypeScript','Next.js','AWS','DynamoDB']],
+ ['Quakewatch','#d9480f',['React','TypeScript','D3.js','Go','Docker']]];
+const T=['Redux','Material UI','D3.js','React','TypeScript','Go','Kubernetes','Spring Boot','Docker','Next.js','AWS','DynamoDB'];
+const $=i=>document.getElementById(i),L=$('L'),R=$('R'),S=$('cables'),say=$('say'),start=say.textContent;
+L.innerHTML=P.map(([n,c],i)=>`<li><button aria-pressed="false" data-p="${i}" style="--c:${c}">${n}<i></i></button></li>`).join('');
+R.innerHTML=T.map(t=>`<li><button aria-pressed="false" data-t="${t}"><i></i>${t}</button></li>`).join('');
+let sel=null;
+const join=a=>a.length<2?a[0]:a.slice(0,-1).join(', ')+' and '+a.at(-1);
+const on=(p,t)=>!sel||sel===String(p)||sel===t;
+function draw(){
+  const b=S.getBoundingClientRect(),pt=(e,r)=>{const q=e.querySelector('i').getBoundingClientRect();return[(r?q.right:q.left)-b.left,q.top-b.top+q.height/2]};
+  S.innerHTML=P.flatMap(([n,c,ts],i)=>ts.map((t,k)=>{
+    const[a,y]=pt(L.children[i],1),[x,z]=pt(R.children[T.indexOf(t)],0),m=(x-a)*.55,o=(k-(ts.length-1)/2)*2;
+    return`<path stroke="${c}" class="${on(i,t)?'':'off'}" d="M${a} ${y+o}C${a+m} ${y+o} ${x-m} ${z} ${x} ${z}"/>`})).join('');
+}
+function paint(){
+  for(const e of $('rack').querySelectorAll('button')){
+    const{p,t}=e.dataset,id=p??t;
+    e.setAttribute('aria-pressed',id===sel);
+    e.classList.toggle('off',!!sel&&!(id===sel||(p?P[p][2].includes(sel):P[sel]?.[2].includes(t))));
+  }
+  say.textContent=!sel?start:P[sel]?`${P[sel][0]}: ${join(P[sel][2])}.`:`${sel}: used in ${join(P.filter(x=>x[2].includes(sel)).map(x=>x[0]))}.`;
+  draw();
+}
+$('rack').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const id=b.dataset.p??b.dataset.t;sel=sel===id?null:id;paint()});
+const ro=new ResizeObserver(draw);ro.observe($('rack'));
+document.fonts?.ready.then(draw);
+}
+</script>
+</body>
+</html>
