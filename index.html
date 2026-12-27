@@ -4,203 +4,126 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bilal Sohail, full-stack developer</title>
-<meta name="claude:search" content="A one-page developer portfolio for Bilal Sohail, a full-stack developer in Ottawa. Glowing cables link each project to the tools behind it. Blue and white sections follow, each with something to try: a network map to drag, a small terminal to type in and a chat message to send, then a career timeline and contact links.">
+<meta name="claude:search" content="A dark one-page developer portfolio for Bilal Sohail, a full-stack developer in Ottawa. A grid of rounded cards shows his work, with a network map to drag, a small terminal to type in and a chat message to send, followed by experience, skills and contact links.">
 <meta name="description" content="Full-stack developer in Ottawa, available for contract work. React, TypeScript, D3, Go and AWS.">
-<meta name="theme-color" content="#1b36d9">
+<meta name="theme-color" content="#0e1117">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap">
 <style>
-:root{color-scheme:light;--deep:#1b36d9;--ink:#0e1538;--sky:#edf1ff;--tint:#dbe4ff;--mute:#4a5378;--pale:#dfe6ff}
+:root{color-scheme:dark;--bg:#0e1117;--card:#171c26;--line:#272e3b;--text:#aab2c0;--blue:#6ea2ff}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-body{margin:0;background:#fff;color:var(--ink);font:500 18px/1.5 "Rethink Sans",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}ul,ol{padding:0;list-style:none}
-h1,h2{font-weight:800;letter-spacing:-.022em;line-height:1;text-wrap:balance}
-h1{font-size:clamp(44px,7.6vw,96px)}h2{font-size:clamp(36px,5vw,64px)}h3{font-size:21px;line-height:1.25}
-a{color:inherit;text-underline-offset:.22em}button,input{font:inherit;color:inherit}button{cursor:pointer}
-:focus-visible{outline:3px solid currentColor;outline-offset:3px}
-.w{max-width:1240px;margin:auto;padding-inline:clamp(20px,4vw,48px)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border:0;border-radius:99px;background:var(--deep);color:#fff;font-weight:700;text-decoration:none}
-.links{display:flex;flex-wrap:wrap;gap:0 26px;margin-top:18px}.links a{font-weight:700;min-height:44px;display:inline-flex;align-items:center}
+html{scroll-behavior:smooth;scroll-padding-top:20px;background:var(--bg)}
+body{margin:0;background:radial-gradient(min(1100px,130vw) 620px at 82% 60px,#2a3f6e,transparent) no-repeat,var(--bg);color:var(--text);font:500 17px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0}ul,ol{padding:0;list-style:none}h1,h2,h3,b,dt{color:#fff}
+h1{font-size:clamp(43px,7.4vw,88px);line-height:1.05;font-weight:800;letter-spacing:-.04em;text-wrap:balance}
+h2{font-size:clamp(23px,2.5vw,30px);line-height:1.2;font-weight:800;letter-spacing:-.025em}
+h3{font-size:18px;line-height:1.35;font-weight:700}
+a{color:#fff;text-underline-offset:.25em}button,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.w{max-width:1200px;margin:auto;padding-inline:clamp(18px,4vw,40px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border:0;border-radius:99px;background:#fff;color:var(--bg);font-weight:700;text-decoration:none}.btn:hover{background:#d9e5ff}
+.quiet{background:none;color:#fff;box-shadow:inset 0 0 0 1px #465064}.quiet:hover{background:#ffffff14}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+nav{display:flex;align-items:center;gap:6px 26px;padding-block:20px}nav b{margin-right:auto;font-size:18px;font-weight:700}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-size:16px}nav a:last-child{padding-inline:18px;border-radius:99px;box-shadow:inset 0 0 0 1px #465064;font-weight:700}
+.hero{padding-block:clamp(44px,8vw,104px) clamp(44px,6vw,80px)}.hero p{font-size:clamp(17px,1.7vw,20px);max-width:33em;margin:22px 0 28px;color:#c0c8d6}
+@media(max-width:560px){nav a:not(:last-child){display:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<style>
-.top{background:radial-gradient(80% 80% at 75% 65%,#3352f5,transparent),var(--deep);color:#fff;padding-block:18px clamp(36px,5vw,64px)}
-nav{display:flex;flex-wrap:wrap;gap:0 26px;align-items:center}
-nav b{margin-right:auto;font-size:20px;font-weight:800}nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}nav a:hover{text-decoration:underline}
-.intro{display:grid;gap:24px;padding-block:clamp(32px,5vw,64px) clamp(24px,3vw,36px)}
-.intro p{font-size:20px;max-width:32em;color:var(--pale)}
-.act{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;margin-top:20px}.act .btn{background:#fff;color:var(--deep)}.act a:last-child{font-weight:700;min-height:44px;display:inline-flex;align-items:center}
-#say{color:var(--pale);font-size:17px;min-height:3em}
-.rack{position:relative;display:grid;grid-template-columns:minmax(0,41%) minmax(0,36%);justify-content:space-between}
-.rack ul{display:flex;flex-direction:column;justify-content:space-around;position:relative;z-index:1}
-.rack button{font-size:16px;line-height:1.15;width:100%;min-height:44px;display:flex;align-items:center;gap:10px;background:none;border:0;padding:2px 0;color:#fff;text-align:left;transition:opacity .25s}
-.rack ul:first-of-type button{min-height:64px;font-weight:700;justify-content:flex-end;text-align:right}
-.rack i{flex:none;width:12px;height:12px;border-radius:50%;background:var(--c,#fff)}
-.rack button:hover i,.rack [aria-pressed=true] i{box-shadow:0 0 0 5px color-mix(in srgb,var(--c,#fff) 35%,transparent)}
-.rack .off{opacity:.5}
-.rack svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
-.rack path{fill:none;stroke-linecap:round;transition:opacity .25s}
-.cable{stroke-width:2.5;opacity:.62}.pulse{stroke-width:5;stroke-dasharray:3 97;animation:run 4s linear infinite;animation-delay:var(--d)}
-.rack .cable.off{opacity:.1}.rack .pulse.off{opacity:0}.cable.hot{opacity:1;stroke-width:4}
-@keyframes run{from{stroke-dashoffset:103}to{stroke-dashoffset:3}}
-@media(max-width:480px){nav b{width:100%}nav{gap:0 22px}}
-@media(min-width:900px){.intro{grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:56px;align-items:end}
-#say{min-height:2.4em}.rack{grid-template-columns:minmax(0,22%) minmax(0,12%)}.rack button{min-height:36px;font-size:17px}.rack ul:first-of-type button{font-size:20px}}
-</style>
-<header class="top"><div class="w">
+<header class="w">
   <nav aria-label="Main"><b>Bilal Sohail</b><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
-  <div class="intro">
-    <h1>I build web apps, front to back</h1>
-    <div><p>Full-stack developer in Ottawa, Canada, with about 3.5 years at Nokia. I take on contract work in React, TypeScript, D3 and Go.</p>
-    <div class="act"><a class="btn" href="mailto:bmsohail1@gmail.com">Email me</a><a href="#work">See my work</a></div></div>
-  </div>
-  <p id="say" aria-live="polite">What I've built, wired to the tools behind it. Pick one to trace it.</p>
-  <div class="rack" id="rack"><ul id="L" aria-label="Projects"></ul><ul id="R" aria-label="Tools"></ul><svg id="cables" aria-hidden="true"></svg></div>
-</div></header>
-<main id="work">
+  <div class="hero"><h1>I build web apps, front to back.</h1>
+    <p>Full-stack developer in Ottawa, Canada. I work in React, TypeScript, D3 and Go, and I'm open to contract work.</p>
+    <div class="acts"><a class="btn" href="mailto:bmsohail1@gmail.com">Email me</a><a class="btn quiet" href="#work">See my work</a></div></div>
+</header>
 <style>
-.band{padding-block:clamp(56px,8vw,112px)}
-.pair{display:grid;gap:36px;align-items:center}
-.pair p{margin-top:20px;max-width:34em}.pair .where{margin:0 0 12px;font-weight:700}
-.fine{font-size:15px}
-.map{background:var(--sky)}
-.map svg{display:block;width:100%;height:auto;overflow:visible;touch-action:pan-y}
-.map line{stroke:#6d84f0;stroke-width:3;opacity:.55}.map g{cursor:grab;touch-action:none}.map g:active{cursor:grabbing}
-.map circle{stroke:#fff;stroke-width:5}
-@media(min-width:900px){.pair{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:72px}.pair.flip>:first-child{order:2}.pair.flip{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
-</style>
-<section class="band map"><div class="w pair">
-  <div><p class="where">Nokia, 2023 to now</p><h2>Network maps that stay fast</h2>
-    <p>I build an interactive map of network topology with D3.js, React and TypeScript. I cut the unnecessary re-renders, so large networks draw much faster.</p>
-    <p class="fine">Go on, drag a node. This is a sketch of the idea, not Nokia's product.</p></div>
-  <svg id="net" viewBox="0 0 700 500" role="img" aria-label="A sketch of a network: a few large hubs joined to many smaller nodes"></svg>
-</div></section>
-<style>
-.term{background:#fff}
-.tty{background:#0e1538;color:#dfe6ff;border-radius:14px;padding:20px clamp(16px,2.5vw,28px) 16px;box-shadow:0 30px 60px -20px #1b36d966;font:15px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-#out{height:310px;overflow-y:auto;white-space:pre-wrap;overflow-wrap:anywhere}#out b{color:#8fb0ff;font-weight:600}
-.tty form{display:flex;gap:10px;align-items:center;border-top:1px solid #2e3a70;margin-top:12px;padding-top:8px}
-.tty label{color:#8fb0ff}.tty input{flex:1;background:none;border:0;outline:0;min-height:44px;font-size:16px;color:#fff;caret-color:#8fb0ff}.tty form:focus-within{border-color:#8fb0ff}
-.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{min-height:44px;padding:4px 14px;border-radius:8px;border:1px solid #4b5a99;background:none;color:#dfe6ff}.chips button:hover{background:#26316a}
-</style>
-<section class="band term"><div class="w pair flip">
-  <div><p class="where">Nokia, 2023 to now</p><h2>A live terminal in the browser</h2>
-    <p>I develop the Go services on Kubernetes behind an in-browser terminal. They stream real shell sessions to the page as they happen.</p>
-    <p class="fine">This one is a toy that runs on this page only. Type a command, or tap one.</p></div>
-  <div class="tty"><div id="out" role="log" tabindex="0" aria-label="Terminal output"></div>
-    <form id="tf"><label for="cmd">$</label><input id="cmd" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" placeholder="try: help"></form>
-    <div class="chips" id="chips"></div></div>
-</div></section>
-<style>
-.chat{background:var(--tint)}
-.demo{display:grid;gap:14px}
-.win{background:#fff;border-radius:14px;padding:16px 18px;min-height:128px;display:flex;flex-direction:column;gap:10px}
-.win b{font-size:15px}.win .msg{align-self:flex-start;background:#e9edfb;border-radius:16px 16px 16px 4px;padding:8px 14px;font-size:17px}
-.win.me .msg{align-self:flex-end;background:var(--deep);color:#fff;border-radius:16px 16px 4px 16px}
+.grid{display:grid;gap:14px}
+.k{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(20px,2.6vw,32px);display:flex;flex-direction:column}
+.k p{margin-top:10px}.k .meta{margin-top:4px;color:var(--blue);font-size:15.5px}.k .fine{font-size:15px;color:#8f98a8}
+.k .acts{margin-top:20px}.k>.pic{margin-bottom:22px}
+.map svg{display:block;width:100%;height:auto;overflow:visible;touch-action:pan-y;margin-block:auto 22px}
+.map line{stroke:#3a4c78;stroke-width:2.5}.map g{cursor:grab;touch-action:none}.map g:active{cursor:grabbing}
+.stat{justify-content:center}.stat strong{font-size:clamp(34px,5vw,60px);line-height:1.05;letter-spacing:-.04em;color:#fff;font-weight:800}.stat p{margin-top:6px;line-height:1.4}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.tty{background:#0b0e14;border-radius:14px;padding:16px 16px 14px;color:#c8d3e6;font:14px/1.65 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+#out{height:232px;overflow-y:auto;white-space:pre-wrap;overflow-wrap:anywhere}#out b{color:#7fb0ff;font-weight:600}
+.tty form{display:flex;gap:10px;align-items:center;border-top:1px solid var(--line);margin-top:10px;padding-top:4px}.tty form:focus-within{border-color:var(--blue)}
+.tty label{color:#7fb0ff}.tty input{flex:1;background:none;border:0;outline:0;min-height:44px;font-size:16px;color:#fff}.tty input::placeholder{color:#8f98a8}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{min-height:44px;padding:4px 13px;border-radius:10px;border:1px solid #39414f;background:none}.chips button:hover{background:#1d2431}
+.demo{background:#0b0e14;border-radius:14px;padding:16px;display:grid;grid-template-columns:1fr 1fr;gap:12px;flex:1;align-content:space-between}
+.win{display:flex;flex-direction:column;gap:10px;min-height:112px}.win b{font-size:14px;color:#8f98a8}
+.win .msg{align-self:flex-start;background:#252d3b;color:#fff;border-radius:16px 16px 16px 4px;padding:9px 13px;font-size:15.5px;line-height:1.4}
+.win.me .msg{background:#2f62d0}
 .msg.new{animation:pop .3s ease-out}@keyframes pop{from{transform:scale(.7);opacity:0}}
-.hops{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.hops li{background:#ffffffb0;border-radius:10px;padding:10px 12px;font-size:15px;line-height:1.3;transition:background .2s,color .2s}.hops b{display:block;font-size:16px}
-.hops .lit{background:var(--deep);color:#fff}
-.demo .btn{justify-self:start}
-@media(min-width:620px){.demo{grid-template-columns:1fr 1fr}.hops,.demo .btn{grid-column:1/-1}.hops{order:0}}
+.hops{grid-column:1/-1;display:grid;gap:8px}.hops li{border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:14.5px;line-height:1.4;transition:background .2s,border-color .2s;display:flex;justify-content:space-between;gap:12px}
+.hops .lit{background:#24407c;border-color:var(--blue);color:#fff}.demo .btn{grid-column:1/-1}
+.shot{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+@media(min-width:900px){.grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}.map{grid-column:span 4}.stats{grid-column:span 2;grid-template-columns:1fr;gap:18px}.half{grid-column:span 3}.half .pic{min-height:352px}.full{grid-column:1/-1}
+.quake{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:40px;align-items:center}.quake .shot{order:2;margin:0!important}.exp{grid-column:span 4}.skills{grid-column:span 2}}
 </style>
-<section class="band chat"><div class="w pair">
-  <div><p class="where">Personal project</p><h2>Chat with no server to look after</h2>
-    <p>People sign up, log in and message each other in real time. It runs on AWS Lambda, and all of its cloud setup is written as code with AWS CDK.</p>
-    <p>Each message goes only to the person it's for, never to everyone connected.</p>
-    <div class="links"><a href="https://github.com/bsohail/serverless-chat-app">Code on GitHub</a></div></div>
-  <div class="demo">
-    <div class="win me"><b>Sender</b><span class="msg">Is the new build up?</span></div>
-    <div class="win" id="inbox"><b>Recipient</b><span class="msg">Is the new build up?</span></div>
-    <ol class="hops" id="hops" aria-label="The route a message takes"><li><b>API Gateway</b>holds the connection</li><li><b>Lambda</b>finds the recipient</li><li><b>DynamoDB</b>saves the message</li></ol>
-    <button class="btn" id="send">Send another message</button>
-    <p class="fine" style="margin:0;align-self:center;grid-column:1/-1">A simplified replay, not the app itself.</p>
-  </div>
-</div></section>
+<main class="w grid" id="work">
+  <article class="k map">
+    <svg id="net" viewBox="30 10 650 485" role="img" aria-label="A sketch of a network: a few large hubs joined to many smaller nodes"></svg>
+    <h2>Network maps that stay fast</h2><p class="meta">Nokia. D3.js, React, TypeScript</p>
+    <p>I build an interactive map of network topology. I cut the unnecessary re-renders, so large networks draw much faster.</p>
+    <p class="fine">Drag a node to try it. This is a sketch of the idea, not Nokia's product.</p>
+  </article>
+  <div class="stats"><div class="k stat"><strong>3.5 yrs</strong><p>full-time at Nokia</p></div><div class="k stat"><strong>20 h</strong><p>a week for contract work, on Eastern Time</p></div></div>
+  <article class="k half">
+    <div class="tty pic"><div id="out" role="log" tabindex="0" aria-label="Terminal output"></div>
+      <form id="tf"><label for="cmd">$</label><input id="cmd" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" placeholder="try: help"></form>
+      <div class="chips" id="chips"></div></div>
+    <h2>A live terminal in the browser</h2><p class="meta">Nokia. Go, Kubernetes</p>
+    <p>I develop the Go services behind an in-browser terminal. They stream real shell sessions to the page as they happen.</p>
+    <p class="fine">This one is a toy. Type a command, or tap one.</p>
+  </article>
+  <article class="k half">
+    <div class="demo pic"><div class="win me"><b>Sender</b><span class="msg">Is the new build up?</span></div><div class="win" id="inbox"><b>Recipient</b><span class="msg">Is the new build up?</span></div>
+      <ol class="hops" id="hops" aria-label="The route a message takes"><li><b>API Gateway</b>holds the connection</li><li><b>Lambda</b>finds the recipient</li><li><b>DynamoDB</b>saves the message</li></ol>
+      <button class="btn quiet" id="send">Send another message</button></div>
+    <h2>Serverless chat app</h2><p class="meta">Personal project. Next.js, TypeScript, AWS</p>
+    <p>People sign up and message each other in real time. Each message goes only to the person it's for. <a href="https://github.com/bsohail/serverless-chat-app">See the code</a></p>
+    <p class="fine">This is a simplified replay, not the app itself.</p>
+  </article>
+  <article class="k full quake">
+    <img class="shot pic" src="quakewatch.jpg" width="1320" height="900" alt="Quakewatch showing a world map with circles for recent earthquakes, a list of the latest ones and a bar chart of quakes per hour">
+    <div><h2>Quakewatch</h2><p class="meta">Personal project. Go, React, D3.js</p>
+    <p>A live map of the world's earthquakes. A Go service checks U.S. Geological Survey data every minute and streams new quakes to the page.</p>
+    <p class="fine">Built with AI: Claude wrote most of the code. The first load can take up to a minute on free hosting.</p>
+    <div class="acts"><a class="btn" href="https://quakewatch-mfiz.onrender.com">Open the live demo</a><a class="btn quiet" href="https://github.com/bsohail/quakewatch">See the code</a></div></div>
+  </article>
 <style>
-.quake{background:#10151c;color:#fff;overflow:hidden}
-.quake .head{display:grid;gap:20px;margin-bottom:44px}.quake p{color:#c8d2de;max-width:36em}.quake .fine{margin-top:12px}
-.quake .btn{background:#fff;color:#10151c}.quake .links{align-items:center;gap:10px 26px}.quake .links .btn{min-height:50px}
-.quake img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid #35414f}
-@media(min-width:900px){.quake .head{grid-template-columns:1fr 1fr;gap:72px;align-items:end}}
+.exp ul{margin-top:8px}.exp li{padding-block:18px;display:grid;gap:2px 24px}.exp li+li{border-top:1px solid var(--line)}.exp li:last-child{padding-bottom:0}.exp li p{margin:0}.exp li span{color:#8f98a8;font-size:15.5px}
+.skills dt{font-weight:700;margin-top:18px}
+@media(min-width:700px){.exp li{grid-template-columns:minmax(0,1fr) 190px}.exp li span{grid-row:1;grid-column:2;text-align:right}}
+#contact{background:radial-gradient(90% 160% at 85% 110%,#34549b,transparent),var(--card);padding-block:clamp(40px,6vw,76px)}
+#contact h2{font-size:clamp(34px,5vw,58px);line-height:1.08;letter-spacing:-.035em}#contact p{font-size:18px;max-width:34em;margin:14px 0 6px;color:#c0c8d6}
+footer{padding-block:28px 40px;font-size:15px;color:#8f98a8}
 </style>
-<section class="band quake"><div class="w">
-  <div class="head"><div><h2>Quakewatch: the world's earthquakes, live</h2></div>
-    <div><p>A Go service checks U.S. Geological Survey data every minute and streams new quakes to a React and D3 map.</p>
-    <p class="fine">Built with AI: Claude wrote most of the code. The demo is on free hosting, so the first load can take up to a minute.</p>
-    <div class="links"><a class="btn" href="https://quakewatch-mfiz.onrender.com">Open the live demo</a><a href="https://github.com/bsohail/quakewatch">Code on GitHub</a></div></div></div>
-  <img src="quakewatch.jpg" width="1320" height="900" alt="Quakewatch showing a world map with circles for recent earthquakes, a list of the latest ones and a bar chart of quakes per hour">
-</div></section>
+  <section class="k exp" id="experience"><h2>Experience</h2><ul>
+    <li><h3>Software Designer, Full Stack</h3><span>May 2023 to now</span><p>Nokia, Ottawa. React and TypeScript features, a D3.js visualization, and Go services on Kubernetes.</p></li>
+    <li><h3>Software Developer, co-op</h3><span>Sept 2021 to May 2023</span><p>Nokia, Ottawa. React features and Java Spring Boot APIs, delivered end to end.</p></li>
+    <li><h3>IT Intern</h3><span>Jan to April 2021</span><p>Ontario Power Generation, Darlington. Network support, and a visual map of the campus network.</p></li>
+    <li><h3>Bachelor of Computer Science, Honours</h3><span>2018 to 2023</span><p>University of Windsor. Minor in Mathematics, Dean's List.</p></li>
+  </ul></section>
+  <section class="k skills"><h2>Skills</h2><dl>
+    <dt>Front end</dt><dd>React, TypeScript, Next.js, Redux, Material UI, D3.js</dd>
+    <dt>Back end and data</dt><dd>Go, Node.js, Express, Java, Spring Boot, MySQL, MongoDB, DynamoDB</dd>
+    <dt>Cloud</dt><dd>AWS, Docker, Kubernetes, Jenkins</dd>
+    <dt>AI tools</dt><dd>Cursor at work, Claude on personal projects</dd>
+  </dl></section>
+  <section class="k full" id="contact"><h2>Have a project in mind?</h2><p>Tell me what you're building and where you need help.</p>
+    <div class="acts"><a class="btn" href="mailto:bmsohail1@gmail.com">bmsohail1@gmail.com</a><a class="btn quiet" href="https://github.com/bsohail">GitHub</a><a class="btn quiet" href="https://www.linkedin.com/in/bsohail">LinkedIn</a></div></section>
 </main>
-<style>
-.line{margin-top:44px;position:relative}
-.row{padding-block:16px;border-top:1px solid #d5dcf2}.row p{color:var(--mute);font-size:17px}
-.track{position:relative;height:18px;margin-top:12px;background:#eef1fb;border-radius:9px}.track i{position:absolute;inset-block:0;border-radius:9px;background:var(--c)}
-.years{display:grid;grid-template-columns:repeat(9,1fr);font-size:15px;color:var(--mute)}
-.skills{display:grid;gap:28px;margin-top:64px}.skills dt{font-size:21px;font-weight:800}.skills dd{margin-top:6px;color:var(--mute)}
-@media(max-width:560px){.years span:nth-child(even){visibility:hidden}}
-@media(min-width:900px){.row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:center}.track{margin:0;height:26px;border-radius:13px}.track i{border-radius:13px}.years{margin-left:calc((100% - 40px)*5/12 + 40px)}.skills{grid-template-columns:repeat(4,1fr);gap:36px}}
-#contact{background:var(--deep);color:#fff}#contact p{font-size:20px;margin:22px 0 28px;max-width:32em;color:var(--pale)}
-#contact .btn{background:#fff;color:var(--deep);font-size:clamp(18px,2.4vw,24px);min-height:60px;padding-inline:28px}
-</style>
-<section class="band" id="experience"><div class="w">
-  <h2>Experience</h2>
-  <div class="line" id="line"></div>
-  <dl class="skills">
-    <div><dt>Front end</dt><dd>React, TypeScript, Next.js, Redux, Material UI, D3.js</dd></div>
-    <div><dt>Back end and data</dt><dd>Go, Node.js, Express, Java, Spring Boot, MySQL, MongoDB, DynamoDB</dd></div>
-    <div><dt>Cloud</dt><dd>AWS (Lambda, API Gateway, Cognito, CDK), Docker, Kubernetes, Jenkins</dd></div>
-    <div><dt>AI tools</dt><dd>Cursor at work, Claude on personal projects</dd></div>
-  </dl>
-</div></section>
-<section class="band" id="contact"><div class="w">
-  <h2>Have a project in mind?</h2>
-  <p>I'm available for contract work about 20 hours a week, on Eastern Time. Tell me what you're building and where you need help.</p>
-  <a class="btn" href="mailto:bmsohail1@gmail.com">bmsohail1@gmail.com</a>
-  <div class="links"><a href="https://github.com/bsohail">GitHub</a><a href="https://www.linkedin.com/in/bsohail">LinkedIn</a></div>
-</div></section>
+<footer class="w">Bilal Sohail, Ottawa, Canada</footer>
 <script>
 {
 const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
-// Cables from projects to tools
-const P=[
- ['Nokia web app','#ffffff',['Redux','Material UI','D3.js','React','TypeScript']],
- ['Nokia browser terminal','#ffb3c7',['Go','Kubernetes']],
- ['Nokia co-op','#c9bcff',['React','Spring Boot']],
- ['Serverless chat app','#ffe29a',['TypeScript','Next.js','AWS','DynamoDB']],
- ['Quakewatch','#86e8f5',['D3.js','React','TypeScript','Go','Docker']]];
-const T=['Redux','Material UI','D3.js','React','TypeScript','Go','Kubernetes','Spring Boot','Docker','Next.js','AWS','DynamoDB'];
-const L=$('L'),R=$('R'),S=$('cables'),say=$('say'),start=say.textContent;
-L.innerHTML=P.map(([n,c],i)=>`<li><button aria-pressed="false" data-p="${i}" style="--c:${c}">${n}<i></i></button></li>`).join('');
-R.innerHTML=T.map(t=>`<li><button aria-pressed="false" data-t="${t}"><i></i>${t}</button></li>`).join('');
-let sel=null;
-const join=a=>a.length<2?a[0]:a.slice(0,-1).join(', ')+' and '+a.at(-1);
-function draw(){
-  const b=S.getBoundingClientRect(),pt=e=>{const q=e.querySelector('i').getBoundingClientRect();return[q.left-b.left+q.width/2,q.top-b.top+q.height/2]};
-  S.innerHTML=P.flatMap(([n,c,ts],i)=>ts.map((t,k)=>{
-    const[a,y]=pt(L.children[i]),[x,z]=pt(R.children[T.indexOf(t)]),m=(x-a)*.5,d=`M${a} ${y}C${a+m} ${y} ${x-m} ${z} ${x} ${z}`,
-      s=!sel?'':sel===String(i)||sel===t?' hot':' off';
-    return`<path class="cable${s}" stroke="${c}" d="${d}"/>`+(still?'':`<path class="pulse${s}" pathLength="100" stroke="${c}" style="--d:${-(i*1.3+k*.77).toFixed(2)}s" d="${d}"/>`)})).join('');
-}
-function paint(){
-  for(const e of $('rack').querySelectorAll('button')){
-    const{p,t}=e.dataset,id=p??t;
-    e.setAttribute('aria-pressed',id===sel);
-    e.classList.toggle('off',!!sel&&!(id===sel||(p?P[p][2].includes(sel):P[sel]?.[2].includes(t))));
-  }
-  say.textContent=!sel?start:P[sel]?`${P[sel][0]}: ${join(P[sel][2])}.`:`${sel}: used in ${join(P.filter(x=>x[2].includes(sel)).map(x=>x[0]))}.`;
-  draw();
-}
-$('rack').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const id=b.dataset.p??b.dataset.t;sel=sel===id?null:id;paint()});
-const ro=new ResizeObserver(draw);ro.observe($('rack'));
-document.fonts?.ready.then(draw);
-
 // Network sketch: nodes sit on springs, so neighbours follow a dragged one
 const N=[[350,240,30],[170,150,22],[540,150,22],[190,370,22],[520,370,22],[60,80,12],[70,210,12],[210,40,12],[450,50,12],[620,60,12],[650,200,12],[60,340,12],[110,455,12],[270,465,12],[440,465,12],[600,455,12],[650,330,12],[340,110,12]]
-  .map(([x,y,r],i)=>({x,y,hx:x,hy:y,vx:0,vy:0,r,c:i?i<5?'#1b36d9':'#7f97ff':'#0e1538'}));
+  .map(([x,y,r],i)=>({x,y,hx:x,hy:y,vx:0,vy:0,r,c:i?i<5?'#6ea2ff':'#4f669c':'#ffffff'}));
 const E=[[0,1],[0,2],[0,3],[0,4],[1,2],[3,4],[1,5],[1,6],[1,7],[2,8],[2,9],[2,10],[3,11],[3,12],[3,13],[4,14],[4,15],[4,16],[0,17],[1,17]];
 const net=$('net');
 net.innerHTML=E.map(()=>'<line/>').join('')+N.map((n,i)=>`<g data-i="${i}"><circle r="${Math.max(n.r,26)}" fill="transparent" style="stroke:none"/><circle r="${n.r}" fill="${n.c}"/></g>`).join('');
@@ -253,9 +176,6 @@ $('send').addEventListener('click',async e=>{
   put($('inbox'));m=(m+1)%M.length;b.disabled=false;
 });
 
-// Career timeline, drawn to scale from 2018 to 2026
-const J=[['Software Designer, Full Stack','Nokia, Ottawa. May 2023 to now','#1b36d9',2023.33,2027],['Software Developer, co-op','Nokia, Ottawa. September 2021 to May 2023','#5b75f5',2021.67,2023.33],['IT Intern','Ontario Power Generation, Darlington. January to April 2021','#0e1538',2021,2021.33],['Bachelor of Computer Science, Honours','University of Windsor, 2018 to 2023. Minor in Mathematics, Dean\'s List','#a9b9ff',2018.67,2023.33]];
-$('line').innerHTML=J.map(([t,w,c,a,b])=>`<div class="row"><div><h3>${t}</h3><p>${w}</p></div><div class="track" aria-hidden="true"><i style="--c:${c};left:${(a-2018)/9*100}%;width:${(b-a)/9*100}%"></i></div></div>`).join('')+`<div class="years" aria-hidden="true">${[...Array(9)].map((_,i)=>`<span>${2018+i}</span>`).join('')}</div>`;
 }
 </script>
 </body>
